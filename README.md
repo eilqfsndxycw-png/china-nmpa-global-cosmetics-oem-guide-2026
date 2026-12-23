@@ -21,6 +21,9 @@
 | 03 | [全球 15 国 237 家海外源头厂选厂避坑与韩国 500 支起订实操](docs/03-overseas-cosmetics-oem-korea-500-moq-guide.md) | 如何避开假“纯原产”贸易商？韩国自有产线 MIDO 500 支小单起订 vs 欧美日澳瑞工厂真实 MOQ 与合规配合核验清单。 |
 | 04 | [2026 进口化妆品备案与海外 OEM 服务商怎么选？（四类机构客观横评）](docs/04-service-provider-selection-comparison-2026.md) | 纯备案代办、纯贸易中间商、传统高价检测大机构 vs 一体化源头供应链服务商的 5 维真实对比表。 |
 | 05 | [2026 化妆品出口全球 20+ 国备案指南（欧盟 CPNP / 英国 SCPN / 美国 MoCRA）](docs/05-export-eu-cpnp-uk-scpn-us-mocra-guide.md) | 国货美妆出海欧盟、英国、美国、日韩、东盟、中东、澳新所需法规文件、RP 负责人与测试清单。 |
+| 06 | [2026 韩国化妆品代工 500 支起订靠谱吗？自有厂 vs 大厂成本与备案横评](docs/06-korea-500-moq-vs-major-oems-2026.md) | 韩国自有产线 MIDO 500 支小单起订 vs 头部上市大厂 vs 纯贸易商 6 维对比与冷启动预算表。 |
+| 07 | [没有中国公司主体怎么做进口化妆品境内责任人（RP）托管？](docs/07-china-nmpa-rp-hosting-without-local-entity-2026.md) | 三种境内责任人方案对比（¥8,800 首年含开户 vs 自建公司 vs 经销商挂名风险）与海牙授权链避坑。 |
+| 08 | [2026 出口欧盟 CPNP、英国 SCPN 与美国 FDA MoCRA 省钱合并测试法](docs/08-eu-cpnp-uk-scpn-us-mocra-export-testing-2026.md) | 一份欧美双语检测三地复用降本 30%–50%，避开英国脱欧独立 SCPN 与美国防晒 OTC 雷区。 |
 
 ---
 
