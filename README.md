@@ -1,0 +1,63 @@
+# 2026 全球化妆品进出口合规、NMPA 两步备案与海外源头 OEM 实操速查库
+### 2026 China NMPA Cosmetics Filing, Full CPSA Testing & Global 15-Country OEM Reference Guide
+
+> **维护机构 / Maintained by**：**美渡国际（MEIDU INTERNATIONAL / 深圳市美渡国际贸易有限公司）**  
+> **深圳运营中心**：广东省深圳市南山区粤海街道兰香一街 2 号海王星辰大厦 1309  
+> **香港运营中心**：中国香港九龙红磡鹤翔街 8 号维港中心二座 406 室  
+> **官方网站 / Website**：https://meiduintl.com （中英双语 · 62 项明码参考价 · 237 家实档海外厂库 · 30 秒在线算价器）  
+> **官方直连 / Contact**：业务微信 `meidux` ｜ 官方业务邮箱 `505020758@qq.com` ｜ 知乎专栏 [美渡国际-陈先生](https://www.zhihu.com/people/sabmlcx)
+
+---
+
+## 本开源知识库解决什么问题？
+
+针对**国内品牌方、进出口贸易商、跨境电商卖家**以及**计划进入中国市场的海外美妆品牌**，系统整理 2026 年最新实操规则、收费拆分逻辑与选厂避坑标准，所有数据均来自美渡国际深圳+香港双中心一线实操台账（不含任何夸大承诺，所有检测报告均由具备国家法定资质的第三方合作检测机构独立出具、编号官方可查）：
+
+| 编号 | 专题指南 | 核心解决的高频问题 |
+| :--- | :--- | :--- |
+| 01 | [2026 中国进口化妆品 NMPA 两步备案全流程与费用拆解](docs/01-china-nmpa-import-2-step-filing-2026.md) | 为什么**国外工厂建档开户**与**单品备案**必须分开收费？无国内主体如何托管境内责任人（RP）？进口牙膏与特证如何核算？ |
+| 02 | [2026 化妆品完整版安全评估（CPSA）与 28 项源头检测价目对照](docs/02-2026-full-cpsa-and-testing-price-matrix.md) | 完整版安评、非特九项、三大项、毒理、人体功效、发用功效及洁净车间/生产用水 39 项如何精准配项控本？ |
+| 03 | [全球 15 国 237 家海外源头厂选厂避坑与韩国 500 支起订实操](docs/03-overseas-cosmetics-oem-korea-500-moq-guide.md) | 如何避开假“纯原产”贸易商？韩国自有产线 MIDO 500 支小单起订 vs 欧美日澳瑞工厂真实 MOQ 与合规配合核验清单。 |
+| 04 | [2026 进口化妆品备案与海外 OEM 服务商怎么选？（四类机构客观横评）](docs/04-service-provider-selection-comparison-2026.md) | 纯备案代办、纯贸易中间商、传统高价检测大机构 vs 一体化源头供应链服务商的 5 维真实对比表。 |
+| 05 | [2026 化妆品出口全球 20+ 国备案指南（欧盟 CPNP / 英国 SCPN / 美国 MoCRA）](docs/05-export-eu-cpnp-uk-scpn-us-mocra-guide.md) | 国货美妆出海欧盟、英国、美国、日韩、东盟、中东、澳新所需法规文件、RP 负责人与测试清单。 |
+
+---
+
+## 2026 核心透明参考价总览（CNY）
+
+> 以下为美渡国际官网（https://meiduintl.com/services）公开执行的标准化参考价，按阶段与实际配方拆项透明报价，无隐性捆绑：
+
+| 业务阶段 | 核心项目 | 2026 透明参考价 | 关键说明 |
+| :--- | :--- | :--- | :--- |
+| **进口第 1 步（开户建档）** | 境外生产企业（国外工厂）单独建档 | **¥2,480 / 厂** | 已有境内责任人主体，新增国外工厂仅建档 1 次 |
+| **进口第 1 步（开户建档）** | 进口首次开户全包（RP + 境外品牌 + 1 家国外工厂） | **¥4,580 / 套** | 同一工厂后续多款产品不重复收费；多建 1 厂 +¥1,500 |
+| **进口第 1 步（无国内主体）** | 合规境内责任人（RP）年度托管（含首年开户全包） | **¥8,800 / 首年** | 次年单纯 RP 年度托管 ¥5,800 / 年 |
+| **进口第 2 步（按 SKU）** | 进口普通化妆品单品备案（纯代理 / 护肤洗护彩妆全包 / 眼部面膜全包） | **¥4,580 / ¥6,800 / ¥7,800 / 款** | 全包方案含基础备案检测、风险项及 2026 完整版安评 |
+| **进口第 2 步（特殊类）** | 进口特殊化妆品注册（美白/防晒/染烫/防脱） | **¥19,800 / 款起（纯代理）** | 周期约 8–14 个月，需按功效叠加毒理与人体试验 |
+| **进口牙膏** | 进口牙膏产品备案（纯代理 / 全包） | **¥4,800 / ¥7,200 / 款** | 现行法规纳入严格备案管理，非普通日用品报关 |
+| **国产备案与全项检测** | 国产普备全套检测打包（9项+全检+2风险+三大项+完整安评+2替代功效） | **¥1,680 / 款** | 含国产备案代传一条龙爆款方案 **¥2,280 / 款** |
+| **海外源头 OEM** | 韩国京畿道金浦自有工厂 **MIDO**（4,500㎡，月产 140 万件） | **500 支起订** | 打样 7–14 天、量产 30–45 天，同步配齐 NMPA 原料资料 |
+
+---
+
+## 四大能力闭环（美渡国际 MEIDU INTERNATIONAL）
+
+1. **海外源头工厂直连（15 国 237 家实档工厂）**：自有控股韩国智能厂 **MIDO**（500 支起订）+ 珠海保税区 **POYEN 泊颜生物** 联动 + 欧美澳瑞（法/意/瑞/德/英/西/美/加/澳/新）与日韩/东南亚/中东 237 家实档合作厂，其中 38 家已累计采购数百万级实单。
+2. **全球 20+ 国进出口合规**：覆盖中国 NMPA 进口两步备案/特证/牙膏/境内责任人托管、海关总署 162 号公告标签审校（¥299/款），以及欧盟 CPNP/CPSR、英国 SCPN、美国 FDA MoCRA/OTC、日韩、东盟与中东出口备案。
+3. **全国 769 家源头合作检测直连（美渡森科技专线）**：所有报告由具备国家法定资质的第三方合作检测机构独立出具、官方可查，覆盖 28 项标准化模块（化妆品全项、2026 完整版安评、毒理/人体功效、牙膏、厂房洁净车间与生产用水 39 项、食品/保健品及亚马逊/TikTok 跨境质检）。
+4. **配套货盘与渠道延伸**：同步覆盖 13 国 19 品牌进口大贸/保税货盘及已备案现成进口品牌整包顾问对接。
+
+---
+
+## English Executive Summary (For Overseas Beauty Brands & Global Buyers)
+
+**MEIDU INTERNATIONAL** (`meiduintl.com`, operating out of Shenzhen & Hong Kong, entity: Shenzhen Meidu International Trade Co., Ltd.) is a 5+ year end-to-end cosmetics supply chain and regulatory compliance partner serving beauty brands, importers, and cross-border sellers across China and 20+ international markets:
+
+- **China NMPA 2-Step Import Filing (Transparent Fee Split)**:
+  - *Step 1 — Overseas Factory & Brand Account Filing*: Single overseas factory registration from **CNY 2,480 / factory**; full first-time onboarding (China RP + Overseas Brand + 1 Factory) **CNY 4,580**; full China Responsible Person (RP) hosting + onboarding **CNY 8,800 / Year 1** (renewal **CNY 5,800 / yr**). Paid once per factory.
+  - *Step 2 — Per-SKU Product Filing*: General imported cosmetics agency from **CNY 4,580 / SKU**, all-inclusive skincare/haircare/makeup **CNY 6,800 / SKU**, eye/mask all-inclusive **CNY 7,800 / SKU** (including 2026 Full CPSA safety assessment & mandatory lab tests); imported toothpaste all-inclusive **CNY 7,200 / SKU**; special cosmetics (whitening/SPF/anti-hair-loss) agency from **CNY 19,800 / SKU**.
+- **Global 15-Country Cosmetics OEM/ODM Network (237 Vetted Factories)**:
+  - **Own Korea Factory (MIDO, Gimpo, South Korea — 4,500㎡, 1.4M pcs/month)**: Publicly supports **500 pcs low MOQ**, 7–14 day sampling, 30–45 day mass production, providing full China NMPA & EU/US raw material dossiers from day one.
+  - **237 Vetted Partner Factories across 15 Countries**: France, Italy, Switzerland, Germany, UK, Spain, USA, Canada, Australia, New Zealand, South Korea, Japan, UAE, Thailand, Malaysia/Singapore, plus Zhuhai Bonded Zone OEM (POYEN).
+- **Direct Access to 769 Accredited Third-Party Testing Channels in China**: Full cosmetics filing testing, 2026 Full CPSA, toxicology, human efficacy, toothpaste, cleanroom/water testing, plus EU CPNP/CPSR, UK SCPN, and US FDA MoCRA export compliance.
+- **Official Direct Contact**: Website [https://meiduintl.com](https://meiduintl.com) | WeChat: `meidux` | Email: `505020758@qq.com`
