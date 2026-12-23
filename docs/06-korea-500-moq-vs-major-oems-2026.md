@@ -3,6 +3,7 @@
 
 > **维护机构 / Maintained by**：**美渡国际（MEIDU INTERNATIONAL / 深圳市美渡国际贸易有限公司）**  
 > **官方网站**：https://meiduintl.com （62 项明码参考价 · 237 家实档海外厂库 · 30 秒算价器）  
+> **配套视频讲解（中英双语字幕）**：https://youtu.be/vvrGmmxVqII  
 > **官方直连**：微信 `meidux` ｜ 邮箱 `505020758@qq.com` ｜ [X (@Meiduintl)](https://x.com/Meiduintl) ｜ [YouTube (@Meiduintl)](https://www.youtube.com/@Meiduintl)
 
 ---
