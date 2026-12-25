@@ -9,7 +9,7 @@
 
 ## 一、核心结论（120 字速览）
 
-2026 年中国药监局（NMPA）对进口特殊化妆品（**防晒、祛斑美白、防脱发、染发、烫发及宣称新功效**，俗称「5+1 特证」）实行严格的**国家局审评注册制**。实操中费用必须严格区分两步：**第 1 步境外工厂建档与境内责任人开户（首次全包 ¥4,580 / 套，无国内主体含首年 RP 托管 ¥8,800）**，以及**第 2 步单款产品特证注册全案（纯代理 ¥19,800 起；全案参考价：烫发 ¥45,000、染发 ¥55,000、防晒 ¥68,000、祛斑美白 ¥78,000、防脱发 ¥88,000，周期约 6–14 个月）**。特别提醒：**抗皱、紧致、舒缓、保湿不属于特殊化妆品**，走普通备案+功效评价即可，可省数万元与半年以上周期。
+2026 年中国药监局（NMPA）对进口特殊化妆品（**防晒、祛斑美白、防脱发、染发、烫发及宣称新功效**，俗称「5+1 特证」）实行严格的**国家局审评注册制**。实操中费用必须严格区分两步：**第 1 步境外工厂建档与境内责任人开户（单厂 ¥1,680 起 / 首次开户全包 ¥2,980 起，无国内主体含首年 RP 托管 ¥6,800 起）**，以及**第 2 步单款产品特证注册（纯代理 ¥9,800 起，实验费按第三方合作所实报实销；全案参考起步价：烫发 ¥29,800 起、染发 ¥36,800 起、防晒 ¥45,800 起、祛斑美白 ¥55,800 起、防脱发 ¥65,800 起，周期约 6–14 个月）**。特别提醒：**抗皱、紧致、舒缓、保湿不属于特殊化妆品**，走普通备案（¥4,800 起）+ 功效评价即可，可省数万元与半年以上周期。
 
 ---
 
@@ -17,16 +17,16 @@
 
 | 功效类别 | 第 2 步单品注册全案参考价 | 核心法定人体/毒理检验项 | 预估总周期（含检测+审评） | 关键加项与避坑提示 |
 | :--- | :--- | :--- | :--- | :--- |
-| **纯代理服务（不含实验费）** | **¥19,800 / 款** | 第三方合作实验室检测费实报实销 | 视具体品类 6–14 个月 | 适合已有实验室合作或需逐项透明核账的品牌 |
-| **烫发类特证** | **¥45,000 / 款** | 微生物、理化、毒理（含皮肤刺激/变态反应等） | 约 6–9 个月 | 严格核对巯基乙酸等限用成分浓度与 pH 值 |
-| **染发类特证** | **¥55,000 / 款** | 微生物、理化、全套毒理（含致突变/皮肤变态） | 约 7–10 个月 | 必须严格匹配《准用染发剂表》，多色号可评估共用毒理策略 |
-| **防晒类特证（SPF / PFA）** | **¥68,000 / 款** | 毒理 + 人体 SPF 值 + 人体长波紫外线 PFA 值 | 约 7–11 个月 | 加测浴后防水（Water Resistant 40/80min）参考 **+¥15,000**；高倍数建议先做体外预筛防翻车 |
-| **祛斑美白类特证** | **¥78,000 / 款** | 毒理 + 祛斑美白人体功效评价试验（8 周临床） | 约 9–13 个月 | 区分「物理遮盖型」与「真祛斑美白型」；务必提前核对美白剂是否在准用/已评估清单 |
-| **防脱发类特证** | **¥88,000 / 款** | 毒理 + 12 周人体毛发密度与拉发临床试验 | 约 10–14 个月 | 临床入组与随访周期长，切忌夸大「生发/治秃」医疗暗示语 |
-| **双功效复合特证（如防晒+美白）** | **¥118,000 / 款** | 统筹双人体临床 + 毒理 + 复合技术审评答辩 | 约 10–14 个月 | 建议先评估拆单或先上核心主功效，避免单一项补正拖累整证进度 |
+| **纯代理服务（不含实验费）** | **¥9,800 / 款起** | 第三方合作实验室检测费按源头实报实销 | 视具体品类 6–14 个月 | 比传统大代理直省 35%–50%，适合逐项透明核账 |
+| **烫发类特证** | **¥29,800 / 款起** | 微生物、理化、毒理（含皮肤刺激/变态反应等） | 约 6–9 个月 | 市场参考 ~~¥4.5万+~~；严格核对限用成分与 pH 值 |
+| **染发类特证** | **¥36,800 / 款起** | 微生物、理化、全套毒理（含致突变/皮肤变态） | 约 7–10 个月 | 市场参考 ~~¥5.5万+~~；核对《准用染发剂表》 |
+| **防晒类特证（SPF / PFA）** | **¥45,800 / 款起** | 毒理 + 人体 SPF 值 + 人体长波紫外线 PFA 值 | 约 7–11 个月 | 市场参考 ~~¥7–9万~~；加测浴后防水 +¥12,000；建议先做体外预筛防翻车 |
+| **祛斑美白类特证** | **¥55,800 / 款起** | 毒理 + 祛斑美白人体功效评价试验（8 周临床） | 约 9–13 个月 | 市场参考 ~~¥8–10万~~；区分物理遮盖型 vs 真祛斑美白型 |
+| **防脱发类特证** | **¥65,800 / 款起** | 毒理 + 12 周人体毛发密度与拉发临床试验 | 约 10–14 个月 | 市场参考 ~~¥9–12万~~；切忌夸大「生发/治秃」医疗暗示语 |
+| **双功效复合特证（如防晒+美白）** | **¥88,000 / 款起** | 统筹双人体临床 + 毒理 + 复合技术审评答辩 | 约 10–14 个月 | 建议先评估拆单或先上核心主功效，避免单一项补正拖累整证进度 |
 
-> **第 1 步（首次进口主体开户，同厂后续不重复收）**：单独国外工厂建档 **¥2,480 / 厂**；首次开户全包（RP + 境外品牌 + 1 家国外工厂）**¥4,580 / 套**；无国内主体含首年 RP 托管 **¥8,800 / 首年**（次年单纯托管 ¥5,800 / 年）。  
-> **2026 完整版安评（特证复杂配方）**：参考 **¥2,680 / 款**。所有检测项目均由具备国家法定资质的第三方合作检测机构独立承检并出具正式报告、报告编号官方可查。
+> **第 1 步（首次进口主体开户，同厂后续不重复收）**：单独国外工厂建档 **¥1,680 / 厂起**；首次开户全包（RP + 境外品牌 + 1 家国外工厂）**¥2,980 / 套起**；无国内主体含首年 RP 托管 **¥6,800 / 首年起**（次年单纯托管 ¥3,800 / 年）。  
+> **2026 完整版安评（特证复杂配方）**：参考 **¥2,280 / 款起**（普通配方单做 ¥299 起）。所有检测项目均由具备国家法定资质的第三方合作检测机构独立承检并出具正式报告、报告编号官方可查。
 
 ---
 
@@ -54,8 +54,8 @@
 ## English Executive Summary
 
 Under China's NMPA regulations in 2026, imported **Special Cosmetics** (Sunscreen/SPF, Whitening/Anti-Freckle, Anti-Hair-Loss, Hair Dye, Hair Perm, and New Efficacy claims) require formal central NMPA registration rather than local notification. **MEIDU INTERNATIONAL** (`meiduintl.com`, Shenzhen & Hong Kong) separates transparent billing into two clear stages:
-- **Step 1 (One-Time Onboarding):** Overseas Factory + Brand + China RP setup **CNY 4,580** (or **CNY 8,800 Year 1** including neutral China RP hosting if you have no local entity).
-- **Step 2 (Per-SKU Special Registration Reference):** Agency-only **CNY 19,800** (lab fees at cost), or turnkey reference packages: Perm **CNY 45,000**, Hair Dye **CNY 55,000**, Sunscreen SPF/PFA **CNY 68,000** (+CNY 15,000 for Water Resistant), Whitening **CNY 78,000**, Anti-Hair-Loss **CNY 88,000**, Dual-Efficacy **CNY 118,000** (6–14 months total).
-- **Key Savings Tip:** Anti-aging, anti-wrinkle, firming, soothing, and hydrating claims are **Ordinary Cosmetics** in China—do NOT overpay for Special Registration.
+- **Step 1 (One-Time Onboarding):** Overseas Factory from **CNY 1,680**; Full Onboarding **CNY 2,980+** (or **CNY 6,800+ Year 1** including neutral China RP hosting if you have no local entity).
+- **Step 2 (Per-SKU Special Registration Reference):** Agency-only from **CNY 9,800** (lab fees at source cost), or turnkey reference packages: Perm from **CNY 29,800**, Hair Dye **CNY 36,800+**, Sunscreen SPF/PFA **CNY 45,800+**, Whitening **CNY 55,800+**, Anti-Hair-Loss **CNY 65,800+**, Dual-Efficacy **CNY 88,000+** (6–14 months total).
+- **Free 5-Minute Triage:** Unsure whether your formula requires Special Registration or qualifies as Ordinary Cosmetics (from CNY 4,800, saving CNY 50,000+)? Send your ingredient list or packaging for a fast complimentary classification check.
 - All laboratory testing is independently performed by nationally qualified third-party laboratories with publicly verifiable report numbers.
 - Website: https://meiduintl.com/services/cn-import-special-registration | WeChat: `meidux` | Tel: `+86 133-1642-8200` | Email: `505020758@qq.com`
