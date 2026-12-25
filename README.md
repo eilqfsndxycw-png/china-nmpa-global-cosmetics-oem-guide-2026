@@ -24,6 +24,9 @@
 | 06 | [2026 韩国化妆品代工 500 支起订靠谱吗？自有厂 vs 大厂成本与备案横评](docs/06-korea-500-moq-vs-major-oems-2026.md) | 韩国自有产线 MIDO 500 支小单起订 vs 头部上市大厂 vs 纯贸易商 6 维对比与冷启动预算表。 |
 | 07 | [没有中国公司主体怎么做进口化妆品境内责任人（RP）托管？](docs/07-china-nmpa-rp-hosting-without-local-entity-2026.md) | 三种境内责任人方案对比（¥8,800 首年含开户 vs 自建公司 vs 经销商挂名风险）与海牙授权链避坑。 |
 | 08 | [2026 出口欧盟 CPNP、英国 SCPN 与美国 FDA MoCRA 省钱合并测试法](docs/08-eu-cpnp-uk-scpn-us-mocra-export-testing-2026.md) | 一份欧美双语检测三地复用降本 30%–50%，避开英国脱欧独立 SCPN 与美国防晒 OTC 雷区。 |
+| 09 | [2026 进口防晒/祛斑美白/防脱特殊化妆品 NMPA 注册周期、毒理人体试验与预算清单](docs/09-import-special-cosmetics-nmpa-registration-2026.md) | 防晒 ¥68,000、美白 ¥78,000、防脱 ¥88,000 等分功效参考价与 6–14 个月周期拆解，避开把抗皱误报特证大坑。 |
+| 10 | [法国、瑞士、意大利、德国高端护肤品 OEM 源头厂怎么对接？（2026 避开中间商实操）](docs/10-european-cosmetics-oem-sourcing-fr-ch-it-de-2026.md) | 欧洲四大产区 63+ 家实档厂真实 MOQ 对比、4 步识破二道贸易商与签约前锁死 NMPA 原料资料条款。 |
+| 11 | [海关总署 162 号公告进口化妆品中文标签审校雷区与清关前 10 项自查清单](docs/11-china-customs-162-cosmetics-chinese-label-audit-2026.md) | 避开 8 大口岸扣货/保税区高价返工雷区，启运前 ¥299/款 逐字核验中文标与 NMPA 凭证一致性。 |
 
 ---
 
@@ -48,7 +51,7 @@
 
 1. **海外源头工厂直连（15 国 237 家实档工厂）**：自有控股韩国智能厂 **MIDO**（500 支起订）+ 珠海保税区 **POYEN 泊颜生物** 联动 + 欧美澳瑞（法/意/瑞/德/英/西/美/加/澳/新）与日韩/东南亚/中东 237 家实档合作厂，其中 38 家已累计采购数百万级实单。
 2. **全球 20+ 国进出口合规**：覆盖中国 NMPA 进口两步备案/特证/牙膏/境内责任人托管、海关总署 162 号公告标签审校（¥299/款），以及欧盟 CPNP/CPSR、英国 SCPN、美国 FDA MoCRA/OTC、日韩、东盟与中东出口备案。
-3. **全国 769 家源头合作检测直连（美渡森科技专线）**：所有报告由具备国家法定资质的第三方合作检测机构独立出具、官方可查，覆盖 28 项标准化模块（化妆品全项、2026 完整版安评、毒理/人体功效、牙膏、厂房洁净车间与生产用水 39 项、食品/保健品及亚马逊/TikTok 跨境质检）。
+3. **全品类合规检测统筹**：所有报告由具备国家法定资质的第三方合作检测机构独立出具、官方可查，覆盖 28 项标准化模块（化妆品全项、2026 完整版安评、毒理/人体功效、牙膏、厂房洁净车间与生产用水 39 项、食品/保健品及亚马逊/TikTok 跨境质检）。
 4. **配套货盘与渠道延伸**：同步覆盖 13 国 19 品牌进口大贸/保税货盘及已备案现成进口品牌整包顾问对接。
 
 ---
@@ -63,5 +66,5 @@
 - **Global 15-Country Cosmetics OEM/ODM Network (237 Vetted Factories)**:
   - **Own Korea Factory (MIDO, Gimpo, South Korea — 4,500㎡, 1.4M pcs/month)**: Publicly supports **500 pcs low MOQ**, 7–14 day sampling, 30–45 day mass production, providing full China NMPA & EU/US raw material dossiers from day one.
   - **237 Vetted Partner Factories across 15 Countries**: France, Italy, Switzerland, Germany, UK, Spain, USA, Canada, Australia, New Zealand, South Korea, Japan, UAE, Thailand, Malaysia/Singapore, plus Zhuhai Bonded Zone OEM (POYEN).
-- **Direct Access to 769 Accredited Third-Party Testing Channels in China**: Full cosmetics filing testing, 2026 Full CPSA, toxicology, human efficacy, toothpaste, cleanroom/water testing, plus EU CPNP/CPSR, UK SCPN, and US FDA MoCRA export compliance.
+- **Full-Category Cosmetics & Cross-Border Lab Testing Coordination**: All reports independently issued by nationally qualified third-party laboratories with verifiable report numbers — covering NMPA safety testing, 2026 Full CPSA, toxicology, human efficacy, toothpaste, cleanroom/water testing, plus EU CPNP/CPSR, UK SCPN, and US FDA MoCRA export compliance.
 - **Official Direct Contact**: Website [https://meiduintl.com](https://meiduintl.com) | WeChat: `meidux` | Email: `505020758@qq.com`
