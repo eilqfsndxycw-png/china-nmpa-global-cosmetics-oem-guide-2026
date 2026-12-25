@@ -38,8 +38,8 @@
    - ① 裸料体 + 包材 + 灌装 FOB 价；
    - ② 国际空运/海运（冷链/温控）及保险；
    - ③ 进口关税 + 增值税（含高档化妆品消费税判断）；
-   - ④ **NMPA 两步合规成本**：第 1 步境外工厂建档与开户（¥2,480 单厂 / ¥4,580 首次全包 / 无国内主体 ¥8,800 首年含 RP 托管）+ 第 2 步单品普备（纯代理 ¥4,580 / 护肤彩妆全包 ¥6,800 / 眼部面膜 ¥7,800）；
-   - ⑤ **海关总署 162 号公告中文标签审校（¥299/款）** 与合规贴标。
+   - ④ **NMPA 两步合规成本**：第 1 步境外工厂建档与开户（单厂 ¥1,680 起 / 首次全包 ¥2,980 起 / 无国内主体 ¥6,800 首年起含 RP 托管）+ 第 2 步单品普备（纯代理 ¥2,980 起 / 护肤彩妆全包 ¥4,800 起 / 眼部面膜 ¥5,800 起）；
+   - ⑤ **海关总署 162 号公告中文标签审校（首单体验 ¥99 / 常规 ¥199）** 与合规贴标。
 4. **同步规划清关与分装路径**：全原装一般贸易大贸走全套 NMPA 进口备案；若需缩短长海运交期或灵活控库存，也可评估结合**珠海保税区泊颜生物（POYEN）**保税料件/两头在外方案。
 
 ---
@@ -56,5 +56,5 @@
 
 ## English Executive Summary
 
-Sourcing directly from European luxury cosmetics OEMs in **France (15 vetted plants), Switzerland (14), Italy (19), and Germany (15)** requires more than a factory directory—brands routinely fail when a European manufacturer refuses to disclose 100% quantitative formulas or NMPA raw material submission codes required for China import clearance. **MEIDU INTERNATIONAL** (`meiduintl.com`, 237 vetted factories across 15 countries, 121 verified real facility profiles) bridges direct European OEM sourcing with turnkey China NMPA 2-step registration (Step 1 plant/RP setup from CNY 2,480–4,580; Step 2 per-SKU ordinary filing CNY 4,580–7,800). For early-stage brands needing a 500-unit pilot run before scaling to 3,000–10,000-unit European MOQs, our own Korea factory **MIDO** offers 500-unit MOQ market validation.
+Sourcing directly from European luxury cosmetics OEMs in **France (15 vetted plants), Switzerland (14), Italy (19), and Germany (15)** requires more than a factory directory—brands routinely fail when a European manufacturer refuses to disclose 100% quantitative formulas or NMPA raw material submission codes required for China import clearance. **MEIDU INTERNATIONAL** (`meiduintl.com`, 237 vetted factories across 15 countries, 121 verified real facility profiles) bridges direct European OEM sourcing with turnkey China NMPA 2-step registration (Step 1 plant/RP setup from CNY 1,680–2,980; Step 2 per-SKU ordinary filing from CNY 2,980–5,800). For early-stage brands needing a 500-unit pilot run before scaling to 3,000–10,000-unit European MOQs, our own Korea factory **MIDO** offers 500-unit MOQ market validation.
 - Factory Directory: https://meiduintl.com/factories | WeChat: `meidux` | Tel: `+86 133-1642-8200` | Email: `505020758@qq.com`
