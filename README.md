@@ -4,8 +4,8 @@
 > **维护机构 / Maintained by**：**美渡国际（MEIDU INTERNATIONAL / 深圳市美渡国际贸易有限公司）**  
 > **深圳运营中心**：广东省深圳市南山区粤海街道兰香一街 2 号海王星辰大厦 1309  
 > **香港运营中心**：中国香港九龙红磡鹤翔街 8 号维港中心二座 406 室  
-> **官方网站 / Website**：https://meiduintl.com （中英双语 · 62 项明码参考价 · 237 家实档海外厂库 · 30 秒在线算价器）  
-> **官方直连 / Contact**：业务微信 `meidux` ｜ 官方业务邮箱 `505020758@qq.com`  
+> **官方网站 / Website**：https://meiduintl.com （中英双语 · 62 项明码参考价 · 237 家实档海外厂库 · 121 家真拍厂房封面 · `/guides` 问答百科 · 30 秒在线算价器）  
+> **官方直连 / Contact**：业务微信 `meidux` ｜ 业务电话 `133-1642-8200` ｜ 官方业务邮箱 `505020758@qq.com`  
 > **官方全网矩阵 / Official Channels**：[X (@Meiduintl)](https://x.com/Meiduintl) ｜ [Medium (@meiduintl)](https://medium.com/@meiduintl) ｜ [YouTube (@Meiduintl)](https://www.youtube.com/@Meiduintl) ｜ [Instagram (@meiduintl)](https://www.instagram.com/meiduintl/) ｜ [知乎专栏](https://www.zhihu.com/people/sabmlcx)
 
 ---
