@@ -24,9 +24,12 @@
 | 06 | [2026 韩国化妆品代工 500 支起订靠谱吗？自有厂 vs 大厂成本与备案横评](docs/06-korea-500-moq-vs-major-oems-2026.md) | 韩国自有产线 MIDO 500 支小单起订 vs 头部上市大厂 vs 纯贸易商 6 维对比与冷启动预算表。 |
 | 07 | [没有中国公司主体怎么做进口化妆品境内责任人（RP）托管？](docs/07-china-nmpa-rp-hosting-without-local-entity-2026.md) | 三种境内责任人方案对比（¥8,800 首年含开户 vs 自建公司 vs 经销商挂名风险）与海牙授权链避坑。 |
 | 08 | [2026 出口欧盟 CPNP、英国 SCPN 与美国 FDA MoCRA 省钱合并测试法](docs/08-eu-cpnp-uk-scpn-us-mocra-export-testing-2026.md) | 一份欧美双语检测三地复用降本 30%–50%，避开英国脱欧独立 SCPN 与美国防晒 OTC 雷区。 |
-| 09 | [2026 进口防晒/祛斑美白/防脱特殊化妆品 NMPA 注册周期、毒理人体试验与预算清单](docs/09-import-special-cosmetics-nmpa-registration-2026.md) | 防晒 ¥68,000、美白 ¥78,000、防脱 ¥88,000 等分功效参考价与 6–14 个月周期拆解，避开把抗皱误报特证大坑。 |
+| 09 | [2026 进口防晒/祛斑美白/防脱特殊化妆品 NMPA 注册周期、毒理人体试验与预算清单](docs/09-import-special-cosmetics-nmpa-registration-2026.md) | 特证纯代理 ¥9,800 起，防晒 ¥45,800 / 美白 ¥55,800 / 防脱 ¥65,800 起透明参考价与 6–14 个月周期拆解，避开把抗皱误报特证大坑。 |
 | 10 | [法国、瑞士、意大利、德国高端护肤品 OEM 源头厂怎么对接？（2026 避开中间商实操）](docs/10-european-cosmetics-oem-sourcing-fr-ch-it-de-2026.md) | 欧洲四大产区 63+ 家实档厂真实 MOQ 对比、4 步识破二道贸易商与签约前锁死 NMPA 原料资料条款。 |
-| 11 | [海关总署 162 号公告进口化妆品中文标签审校雷区与清关前 10 项自查清单](docs/11-china-customs-162-cosmetics-chinese-label-audit-2026.md) | 避开 8 大口岸扣货/保税区高价返工雷区，启运前 ¥299/款 逐字核验中文标与 NMPA 凭证一致性。 |
+| 11 | [海关总署 162 号公告进口化妆品中文标签审校雷区与清关前 10 项自查清单](docs/11-china-customs-162-cosmetics-chinese-label-audit-2026.md) | 避开 8 大口岸扣货/保税区高价返工雷区，启运前首单 ¥99/款 逐字核验中文标与 NMPA 凭证一致性。 |
+| 12 | [2026 进口牙膏 NMPA 备案流程、口腔黏膜刺激与功效测试费用全拆解](docs/12-import-toothpaste-nmpa-filing-and-testing-2026.md) | 基础清洁免额外功效临床（纯代理 ¥3,280 起 / 全包 ¥5,280 起），含氟量/过硬颗粒/防龋美白核验避坑。 |
+| 13 | [纯海外原装进口 vs 珠海保税区进口料件分装：毛利、交期与备案成本全对比](docs/13-overseas-import-vs-zhuhai-bonded-zone-oem-2026.md) | 5 维拆账对比纯原装大贸 vs 珠海泊颜 POYEN 保税加工，物流降本 25%–40%、交期提速 30–45 天组合策略。 |
+| 14 | [国产普通化妆品备案全包 ¥880 检测和 ¥1,280 一条龙分别包含哪些法定报告？](docs/14-domestic-cosmetics-filing-880-1280-bundle-breakdown-2026.md) | 划掉市场 ¥3,500–¥5,000 散测虚高价，拆清 9 项+全检+2 风险+三大项+2026 完整安评+2 替代功效+代传全清单。 |
 
 ---
 
@@ -36,13 +39,14 @@
 
 | 业务阶段 | 核心项目 | 2026 透明参考价 | 关键说明 |
 | :--- | :--- | :--- | :--- |
-| **进口第 1 步（开户建档）** | 境外生产企业（国外工厂）单独建档 | **¥2,480 / 厂** | 已有境内责任人主体，新增国外工厂仅建档 1 次 |
-| **进口第 1 步（开户建档）** | 进口首次开户全包（RP + 境外品牌 + 1 家国外工厂） | **¥4,580 / 套** | 同一工厂后续多款产品不重复收费；多建 1 厂 +¥1,500 |
-| **进口第 1 步（无国内主体）** | 合规境内责任人（RP）年度托管（含首年开户全包） | **¥8,800 / 首年** | 次年单纯 RP 年度托管 ¥5,800 / 年 |
-| **进口第 2 步（按 SKU）** | 进口普通化妆品单品备案（纯代理 / 护肤洗护彩妆全包 / 眼部面膜全包） | **¥4,580 / ¥6,800 / ¥7,800 / 款** | 全包方案含基础备案检测、风险项及 2026 完整版安评 |
-| **进口第 2 步（特殊类）** | 进口特殊化妆品注册（美白/防晒/染烫/防脱） | **¥19,800 / 款起（纯代理）** | 周期约 8–14 个月，需按功效叠加毒理与人体试验 |
-| **进口牙膏** | 进口牙膏产品备案（纯代理 / 全包） | **¥4,800 / ¥7,200 / 款** | 现行法规纳入严格备案管理，非普通日用品报关 |
-| **国产备案与全项检测** | 国产普备全套检测打包（9项+全检+2风险+三大项+完整安评+2替代功效） | **¥1,680 / 款** | 含国产备案代传一条龙爆款方案 **¥2,280 / 款** |
+| **进口第 1 步（开户建档）** | 境外生产企业（国外工厂）单独建档 | **¥1,680 / 厂起** | 已有境内责任人主体，新增国外工厂仅建档 1 次 |
+| **进口第 1 步（开户建档）** | 进口首次开户全包（RP + 境外品牌 + 1 家国外工厂） | **¥2,980 / 套起** | 同一工厂后续多款产品不重复收费；多建 1 厂 +¥1,200 |
+| **进口第 1 步（无国内主体）** | 合规境内责任人（RP）年度托管（含首年开户全包） | **¥6,800 / 首年起** | 次年单纯 RP 年度托管 ¥3,800 / 年起 |
+| **进口第 2 步（按 SKU）** | 进口普通化妆品单品备案（纯代理 / 护肤彩妆全包 / 眼部面膜全包） | **¥2,980 / ¥4,800 / ¥5,800 起** | 全包方案含基础备案检测、风险项及 2026 完整版安评 |
+| **进口第 2 步（特殊类）** | 进口特殊化妆品注册（防晒/美白/防脱/染烫） | **纯代理 ¥9,800 起** | 实验室按合作所实报实销；全案参考 ¥29,800–¥65,800 起 |
+| **进口牙膏** | 进口牙膏产品备案（纯代理 / 全包） | **¥3,280 / ¥5,280 起** | 现行法规纳入严格备案管理，非普通日用品报关 |
+| **国产备案与全项检测** | 国产普备全套检测打包（9项+全检+2风险+三大项+完整安评+2替代功效） | **¥880 / 款起** | 含国产备案代传一条龙爆款方案 **¥1,280 / 款起**（2026 完整安评单做 ¥299 起） |
+| **清关中文标签审校** | 海关总署 162 号公告 1:1 印前逐字审校 | **首单体验 ¥99 / 款** | 常规 ¥199/款，把口岸扣货与保税区返工挡在启运前 |
 | **海外源头 OEM** | 韩国京畿道金浦自有工厂 **MIDO**（4,500㎡，月产 140 万件） | **500 支起订** | 打样 7–14 天、量产 30–45 天，同步配齐 NMPA 原料资料 |
 
 ---
@@ -61,8 +65,8 @@
 **MEIDU INTERNATIONAL** (`meiduintl.com`, operating out of Shenzhen & Hong Kong, entity: Shenzhen Meidu International Trade Co., Ltd.) is a 5+ year end-to-end cosmetics supply chain and regulatory compliance partner serving beauty brands, importers, and cross-border sellers across China and 20+ international markets:
 
 - **China NMPA 2-Step Import Filing (Transparent Fee Split)**:
-  - *Step 1 — Overseas Factory & Brand Account Filing*: Single overseas factory registration from **CNY 2,480 / factory**; full first-time onboarding (China RP + Overseas Brand + 1 Factory) **CNY 4,580**; full China Responsible Person (RP) hosting + onboarding **CNY 8,800 / Year 1** (renewal **CNY 5,800 / yr**). Paid once per factory.
-  - *Step 2 — Per-SKU Product Filing*: General imported cosmetics agency from **CNY 4,580 / SKU**, all-inclusive skincare/haircare/makeup **CNY 6,800 / SKU**, eye/mask all-inclusive **CNY 7,800 / SKU** (including 2026 Full CPSA safety assessment & mandatory lab tests); imported toothpaste all-inclusive **CNY 7,200 / SKU**; special cosmetics (whitening/SPF/anti-hair-loss) agency from **CNY 19,800 / SKU**.
+  - *Step 1 — Overseas Factory & Brand Account Filing*: Single overseas factory registration from **CNY 1,680 / factory**; full first-time onboarding (China RP + Overseas Brand + 1 Factory) from **CNY 2,980**; full China Responsible Person (RP) hosting + onboarding from **CNY 6,800 / Year 1** (renewal from **CNY 3,800 / yr**). Paid once per factory.
+  - *Step 2 — Per-SKU Product Filing*: General imported cosmetics agency from **CNY 2,980 / SKU**, all-inclusive skincare/haircare/makeup from **CNY 4,800 / SKU**, eye/mask all-inclusive from **CNY 5,800 / SKU**; imported toothpaste from **CNY 3,280** agency / **CNY 5,280** all-in; special cosmetics (SPF/whitening/anti-hair-loss) agency from **CNY 9,800 / SKU** (turnkey reference from CNY 29,800–65,800); domestic China all-in lab bundle from **CNY 880 / SKU** (turnkey with filing from **CNY 1,280 / SKU**); Customs Decree 162 Chinese label audit trial **CNY 99 / SKU**.
 - **Global 15-Country Cosmetics OEM/ODM Network (237 Vetted Factories)**:
   - **Own Korea Factory (MIDO, Gimpo, South Korea — 4,500㎡, 1.4M pcs/month)**: Publicly supports **500 pcs low MOQ**, 7–14 day sampling, 30–45 day mass production, providing full China NMPA & EU/US raw material dossiers from day one.
   - **237 Vetted Partner Factories across 15 Countries**: France, Italy, Switzerland, Germany, UK, Spain, USA, Canada, Australia, New Zealand, South Korea, Japan, UAE, Thailand, Malaysia/Singapore, plus Zhuhai Bonded Zone OEM (POYEN).
