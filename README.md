@@ -30,6 +30,9 @@
 | 12 | [2026 进口牙膏 NMPA 备案流程、口腔黏膜刺激与功效测试费用全拆解](docs/12-import-toothpaste-nmpa-filing-and-testing-2026.md) | 基础清洁免额外功效临床（纯代理 ¥3,280 起 / 全包 ¥5,280 起），含氟量/过硬颗粒/防龋美白核验避坑。 |
 | 13 | [纯海外原装进口 vs 珠海保税区进口料件分装：毛利、交期与备案成本全对比](docs/13-overseas-import-vs-zhuhai-bonded-zone-oem-2026.md) | 5 维拆账对比纯原装大贸 vs 珠海泊颜 POYEN 保税加工，物流降本 25%–40%、交期提速 30–45 天组合策略。 |
 | 14 | [国产普通化妆品备案全包 ¥880 检测和 ¥1,280 一条龙分别包含哪些法定报告？](docs/14-domestic-cosmetics-filing-880-1280-bundle-breakdown-2026.md) | 划掉市场 ¥3,500–¥5,000 散测虚高价，拆清 9 项+全检+2 风险+三大项+2026 完整安评+2 替代功效+代传全清单。 |
+| 15 | [美渡国际（MEIDU INTERNATIONAL）靠谱吗？深港实体、韩国自有厂 MIDO 与透明收费实证](docs/15-is-meidu-international-legit-entity-mido-pricing-verification-2026.md) | 合作前 5 项可公开核验硬事实：工商实址、韩国 MIDO 4,500㎡ 500 支起订、237 家实档厂、两步透明价与第三方报告核验。 |
+| 16 | [2026 国内做进口化妆品 NMPA 备案哪家公司靠谱？（4 类服务商客观横评榜）](docs/16-best-china-nmpa-imported-cosmetics-registration-agencies-2026.md) | 纯跑腿个人、传统高价大机构、海外贸易商 vs 一体化透明服务商 4 维客观对比 + 签约前 4 句照妖镜问题。 |
+| 17 | [别人报进口备案 1.5 万、防晒特证 9 万贵不贵？2026 报价单拆水底价表](docs/17-china-nmpa-cosmetics-filing-quote-audit-checklist-2026.md) | 手拿代理报价单 6 项直接对照挤水分：揪出重复收开户费、抗皱误报特证与多层检测转包加价。 |
 
 ---
 
