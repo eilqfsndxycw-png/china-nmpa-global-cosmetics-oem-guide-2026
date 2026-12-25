@@ -2,14 +2,14 @@
 ### China Customs Decree 162 Imported Cosmetics Chinese Label Audit Checklist & 8 Common Detention Pitfalls (2026)
 
 > **维护机构 / Maintained by**：**美渡国际（MEIDU INTERNATIONAL / 深圳市美渡国际贸易有限公司）**  
-> **官方服务**：海关总署 162 号公告标签审校（参考价 **¥299 / 款**）｜ https://meiduintl.com/services  
+> **官方服务**：海关总署 162 号公告标签审校（首单体验 **¥99 / 款**，常规 ¥199）｜ https://meiduintl.com/services/cn-label-1to1-audit  
 > **官方联系**：微信 `meidux` ｜ 业务电话 `133-1642-8200` ｜ 邮箱 `505020758@qq.com`
 
 ---
 
 ## 一、核心结论（120 字速览）
 
-无数进口化妆品品牌顺利办完了 NMPA 备案，却在货到中国口岸时被海关查验扣货、要求高价保税区整改甚至整批退运——**80% 以上都栽在「中文标签与 NMPA 备案凭证不一致」或触碰《化妆品标签管理办法》及海关总署（GACC）口岸检验红线**。发货前只需花 **¥299 / 款**由专业合规团队按海关总署 162 号公告与 NMPA 电子凭证逐字核验中文贴标，即可把数万元滞港、整改与退运风险彻底挡在启运前。
+无数进口化妆品品牌顺利办完了 NMPA 备案，却在货到中国口岸时被海关查验扣货、要求高价保税区整改甚至整批退运——**80% 以上都栽在「中文标签与 NMPA 备案凭证不一致」或触碰《化妆品标签管理办法》及海关总署（GACC）口岸检验红线**。发货前只需花 **¥99 / 款（首单体验，常规 ¥199）**由专业合规团队按海关总署 162 号公告与 NMPA 电子凭证逐字核验中文贴标，即可把数万元滞港、整改与退运风险彻底挡在启运前。
 
 ---
 
@@ -46,7 +46,7 @@
 ## 四、常见问答（FAQ）
 
 **Q1：中文标签可以在海外工厂出货前直接贴好吗？**  
-完全可以，而且**最省钱高效**。只要在印刷贴标前把最终设计稿与 NMPA 凭证交由合规团队审校定稿（美渡审校参考价 **¥299 / 款**），由海外工厂或香港/海外仓贴好再启运，可大幅降低中国口岸保税仓高昂的人工返工费。
+完全可以，而且**最省钱高效**。只要在印刷贴标前把最终设计稿与 NMPA 凭证交由合规团队审校定稿（美渡首单体验 **¥99 / 款**，常规 ¥199），由海外工厂或香港/海外仓贴好再启运，可大幅降低中国口岸保税仓高昂的人工返工费。
 
 **Q2：跨境电商（BBC 保税仓）和一般贸易（大贸完税）的中文标签要求一样吗？**  
 不一样。一般贸易大贸进口必须完成 NMPA 备案/注册并加贴实体规范中文标签；跨境电商零售进口（BBC）可按跨境监管要求在订购页面提供中文电子标签。但若计划进驻国内线下商超、百强 CS、院线或常规国内电商大贸店，必须提前按一般贸易完成两步进口备案与实体中文标审校。
@@ -55,5 +55,5 @@
 
 ## English Executive Summary
 
-Even after securing China NMPA registration, over 80% of port detentions for imported cosmetics happen because the physical **Chinese Label** violates **GACC (China Customs) Decree 162** or deviates—even by a single character—from the official NMPA certificate. Common triggers include mismatched Responsible Person (RP) addresses, incorrect INCI ordering (failing to separate ≤0.1% trace ingredients), prohibited medical/special claims on ordinary products, missing "Little Golden Shield" marks on children's products, or stickers covering original batch codes. **MEIDU INTERNATIONAL** (`meiduintl.com`) provides pre-shipment **Customs Decree 162 Chinese Label Audit** at **CNY 299 / SKU** alongside full 2-step NMPA import filing so brands fix artwork before shipping rather than paying costly bonded-warehouse rework or return freight.
+Even after securing China NMPA registration, over 80% of port detentions for imported cosmetics happen because the physical **Chinese Label** violates **GACC (China Customs) Decree 162** or deviates—even by a single character—from the official NMPA certificate. Common triggers include mismatched Responsible Person (RP) addresses, incorrect INCI ordering (failing to separate ≤0.1% trace ingredients), prohibited medical/special claims on ordinary products, missing "Little Golden Shield" marks on children's products, or stickers covering original batch codes. **MEIDU INTERNATIONAL** (`meiduintl.com`) provides pre-shipment **Customs Decree 162 Chinese Label Audit** from **CNY 99 / SKU (first-order trial; CNY 199 standard)** alongside full 2-step NMPA import filing so brands fix artwork before shipping rather than paying costly bonded-warehouse rework or return freight.
 - Services: https://meiduintl.com/services | WeChat: `meidux` | Tel: `+86 133-1642-8200` | Email: `505020758@qq.com`
