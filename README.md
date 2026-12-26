@@ -39,6 +39,12 @@
 | 21 | [美容院与轻医美贴牌瑞士/法国/德国院线安瓶：不压 1 万支货合法大贸清关实操](docs/21-salon-private-label-swiss-french-german-ampoules-low-moq-china-2026.md) | 柔性欧瑞厂 + 韩国 MIDO 500 支测款 + 珠海泊颜保税分装双轨组合，避开医疗违禁宣称与高起订量压货。 |
 | 22 | [进口化妆品到口岸因中文标签被海关扣货怎么办？2026 紧急整改与启运前 ¥99 审校止损](docs/22-china-customs-162-cosmetics-label-detention-emergency-fix-2026.md) | 复盘 8 大口岸扣货隐形雷区与 4 步保税仓急救流程，启运前首单 ¥99 逐字标红堵死几万元滞港损失。 |
 | 23 | [欧洲化妆品厂做好货拒给 100% 配方和 NMPA 原料报送码怎么补救？2026 一线实操解法](docs/23-european-oem-refuses-formula-nmpa-raw-codes-workarounds-2026.md) | 三方 NDA 加密直传配方、附件 14 补报原料安全资料、香港跨境保税回血与签约前 3 条保命条款。 |
+| 24 | [国货美妆出海欧盟 CPNP、英国 SCPN、美国 FDA MoCRA 三地合并省钱实账（2026）](docs/24-eu-cpnp-uk-scpn-us-mocra-shared-testing-savings-2026.md) | EU ¥4,800 / UK ¥4,600 / US MoCRA ¥3,600（OTC ¥12,800），1 套高标英文检测三地复用省 30%–50%。 |
+| 25 | [亚马逊与 TikTok Shop 美区查 FDA MoCRA / CPSR 最快 7 天补齐过审实操（2026）](docs/25-amazon-tiktok-shop-us-beauty-mocra-cpsr-fast-track-2026.md) | 区分普通核查与误触 OTC 红线，配齐 MoCRA 列名、英文质检与实拍六面图一次申诉过审。 |
+| 26 | [韩国代工 500–1,000 支护肤品运回中国大贸清关全流程花多少钱？2026 完整实账单](docs/26-korea-500-to-1000-units-oem-china-landed-cost-ledger-2026.md) | 韩国自有厂 MIDO 500 支生产 + 进口两步备案 + 头程税费逐笔拆账与单支毛利测算。 |
+| 27 | [为什么美渡国际检测和备案比传统机构便宜一半？报告药监局与天猫认不认？](docs/27-how-meidu-cuts-testing-filing-costs-legitimately-2026.md) | 拆穿三层转包溢价，所有报告均由具备国家法定资质第三方合作机构独立出具、官方双重验真。 |
+| 28 | [不想等半年备案周期：收购已办好 NMPA 进口备案的现成海外品牌必核 6 项资质](docs/28-buy-pre-registered-imported-beauty-brand-china-6-checks-2026.md) | 商标转让、年报状态、2026 安评补录、原厂续产、RP 变更权与历史抽检黑名单 6 维尽调表。 |
+| 29 | [澳洲新西兰有机母婴护肤品 OEM 源头厂直连：2026 真实起订量与儿童小金盾避坑](docs/29-australia-nz-organic-baby-skincare-oem-china-compliance-2026.md) | 26 家澳新实档厂起订量实况、剔除高致敏天然精油与儿童「小金盾」法规强制项详解。 |
 
 ---
 
