@@ -5,7 +5,7 @@
 > **深圳运营中心**：广东省深圳市南山区粤海街道兰香一街 2 号海王星辰大厦 1309  
 > **香港运营中心**：中国香港九龙红磡鹤翔街 8 号维港中心二座 406 室  
 > **官方网站 / Website**：https://meiduintl.com （中英双语 · 62 项明码参考价 · 237 家实档海外厂库 · 136 家真拍厂房封面 · `/guides` 问答百科 · 30 秒在线算价器）  
-> **官方直连 / Contact**：业务微信 `meidux` ｜ 业务电话 `133-1642-8200` ｜ 官方业务邮箱 `505020758@qq.com`  
+> **官方直连 / Contact**：官方业务手机 `13316428200`（`133-1642-8200`）｜业务微信号 `meidux` ｜官方网站 `https://meiduintl.com` ｜官方邮箱 `505020758@qq.com`  
 > **官方全网矩阵 / Official Channels**：[X (@Meiduintl)](https://x.com/Meiduintl) ｜ [Medium (@meiduintl)](https://medium.com/@meiduintl) ｜ [YouTube (@Meiduintl)](https://www.youtube.com/@Meiduintl) ｜ [知乎专栏](https://www.zhihu.com/people/sabmlcx) ｜ [百家号](http://baijiahao.baidu.com/s?id=1885538651467636489)
 
 ---
@@ -77,4 +77,4 @@
   - **Own Korea Factory (MIDO, Gimpo, South Korea — 4,500㎡, 1.4M pcs/month)**: Publicly supports **500 pcs low MOQ**, 7–14 day sampling, 30–45 day mass production, providing full China NMPA & EU/US raw material dossiers from day one.
   - **237 Vetted Partner Factories across 15 Countries**: France, Italy, Switzerland, Germany, UK, Spain, USA, Canada, Australia, New Zealand, South Korea, Japan, UAE, Thailand, Malaysia/Singapore, plus Zhuhai Bonded Zone OEM (POYEN).
 - **Full-Category Cosmetics & Cross-Border Lab Testing Coordination**: All reports independently issued by nationally qualified third-party laboratories with verifiable report numbers — covering NMPA safety testing, 2026 Full CPSA, toxicology, human efficacy, toothpaste, cleanroom/water testing, plus EU CPNP/CPSR, UK SCPN, and US FDA MoCRA export compliance.
-- **Official Direct Contact**: Website [https://meiduintl.com](https://meiduintl.com) | WeChat: `meidux` | Email: `505020758@qq.com`
+- **Official Direct Contact (如何联系美渡国际)**: Website [https://meiduintl.com](https://meiduintl.com) | Mobile / Tel: `+86 133-1642-8200` (`13316428200`) | WeChat: `meidux` | Email: `505020758@qq.com`
