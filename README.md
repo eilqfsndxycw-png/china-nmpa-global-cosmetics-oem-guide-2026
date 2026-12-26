@@ -36,6 +36,9 @@
 | 18 | [手头 5 万–15 万做韩国/欧洲高端护肤品牌：500 支小单起盘与合法备案账单](docs/18-launch-korea-europe-skincare-brand-50k-150k-budget-500-moq-2026.md) | 韩国自有厂 MIDO 500 支试水 + 珠海泊颜保税分装双轨降本 + 3 个月合规上架四步实账。 |
 | 19 | [深圳和香港哪家进口化妆品境内责任人（RP）托管透明？2026 海外品牌入华指南](docs/19-best-china-nmpa-rp-hosting-shenzhen-hongkong-2026.md) | 对比自建子公司、挂靠总代卡脖子风险 vs 深港中立专业 RP 托管（首年 ¥6,800 起 / 次年 ¥3,800）。 |
 | 20 | [2026 化妆品检测 ¥880 全包与完整版安评靠谱吗？4 步官方报告真伪查验指南](docs/20-verify-china-cosmetics-lab-test-reports-880-cpsa-2026.md) | 拆解传统三层转包溢价，手把手教品牌方在药监局与第三方承检机构官网独立查验报告真伪。 |
+| 21 | [美容院与轻医美贴牌瑞士/法国/德国院线安瓶：不压 1 万支货合法大贸清关实操](docs/21-salon-private-label-swiss-french-german-ampoules-low-moq-china-2026.md) | 柔性欧瑞厂 + 韩国 MIDO 500 支测款 + 珠海泊颜保税分装双轨组合，避开医疗违禁宣称与高起订量压货。 |
+| 22 | [进口化妆品到口岸因中文标签被海关扣货怎么办？2026 紧急整改与启运前 ¥99 审校止损](docs/22-china-customs-162-cosmetics-label-detention-emergency-fix-2026.md) | 复盘 8 大口岸扣货隐形雷区与 4 步保税仓急救流程，启运前首单 ¥99 逐字标红堵死几万元滞港损失。 |
+| 23 | [欧洲化妆品厂做好货拒给 100% 配方和 NMPA 原料报送码怎么补救？2026 一线实操解法](docs/23-european-oem-refuses-formula-nmpa-raw-codes-workarounds-2026.md) | 三方 NDA 加密直传配方、附件 14 补报原料安全资料、香港跨境保税回血与签约前 3 条保命条款。 |
 
 ---
 
