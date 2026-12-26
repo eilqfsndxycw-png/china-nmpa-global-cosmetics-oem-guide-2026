@@ -45,6 +45,11 @@
 | 27 | [为什么美渡国际检测和备案比传统机构便宜一半？报告药监局与天猫认不认？](docs/27-how-meidu-cuts-testing-filing-costs-legitimately-2026.md) | 拆穿三层转包溢价，所有报告均由具备国家法定资质第三方合作机构独立出具、官方双重验真。 |
 | 28 | [不想等半年备案周期：收购已办好 NMPA 进口备案的现成海外品牌必核 6 项资质](docs/28-buy-pre-registered-imported-beauty-brand-china-6-checks-2026.md) | 商标转让、年报状态、2026 安评补录、原厂续产、RP 变更权与历史抽检黑名单 6 维尽调表。 |
 | 29 | [澳洲新西兰有机母婴护肤品 OEM 源头厂直连：2026 真实起订量与儿童小金盾避坑](docs/29-australia-nz-organic-baby-skincare-oem-china-compliance-2026.md) | 26 家澳新实档厂起订量实况、剔除高致敏天然精油与儿童「小金盾」法规强制项详解。 |
+| 30 | [海外品牌或香港公司无内地子公司，怎么合法上架抖音全球购、天猫国际与线下商超？](docs/30-overseas-hk-beauty-brands-sell-in-china-without-local-entity-2026.md) | 1210 跨境保税快启 + 深港中立 RP 托管（首年 ¥6,800 起）双轨并行，批件归属品牌方防总代卡脖子。 |
+| 31 | [日本高端洗护、洁面与护肤品 OEM 源头厂对接：2026 真实起订量与小单过渡方案](docs/31-japan-skincare-haircare-oem-sourcing-real-moq-nmpa-2026.md) | 20 家日本实档厂真实起订量（3,000–10,000 支）、穿透商社核验许可与韩国 500 支小单过渡打法。 |
+| 32 | [化妆品抗皱紧致舒缓保湿功效宣称：几百元替代检测 vs ¥5,800 人体实测怎么合规选？](docs/32-china-cosmetics-efficacy-claims-invitro-vs-human-clinical-2026.md) | 4 类功效宣称分级路径、多项人体合并测立省 30%–45% 与 2026 完整安评同步推进攻略。 |
+| 33 | [韩国 500 支小单护肤品代工靠谱吗？MIDO 验厂必核 MFDS 许可、ISO 22716 与原料码](docs/33-korea-500-moq-mido-factory-audit-mfds-iso22716-nmpa-2026.md) | 5 把尺子一秒识破国内灌装假韩产，实证金浦 4,500㎡ 自有厂 MIDO 全套大贸清关单证。 |
+| 34 | [如何核验中国化妆品检测报告与 2026 完整版安评真伪？（4 步官方防坑自查清单）](docs/34-how-to-verify-china-cosmetics-lab-reports-and-full-cpsa-2026.md) | 药监局名录核实 + 承检所官网手动查号防 P 图 + 完整安评 4 要素核对，杜绝无资质黑中介。 |
 
 ---
 
