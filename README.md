@@ -50,6 +50,12 @@
 | 32 | [化妆品抗皱紧致舒缓保湿功效宣称：几百元替代检测 vs ¥5,800 人体实测怎么合规选？](docs/32-china-cosmetics-efficacy-claims-invitro-vs-human-clinical-2026.md) | 4 类功效宣称分级路径、多项人体合并测立省 30%–45% 与 2026 完整安评同步推进攻略。 |
 | 33 | [韩国 500 支小单护肤品代工靠谱吗？MIDO 验厂必核 MFDS 许可、ISO 22716 与原料码](docs/33-korea-500-moq-mido-factory-audit-mfds-iso22716-nmpa-2026.md) | 5 把尺子一秒识破国内灌装假韩产，实证金浦 4,500㎡ 自有厂 MIDO 全套大贸清关单证。 |
 | 34 | [如何核验中国化妆品检测报告与 2026 完整版安评真伪？（4 步官方防坑自查清单）](docs/34-how-to-verify-china-cosmetics-lab-reports-and-full-cpsa-2026.md) | 药监局名录核实 + 承检所官网手动查号防 P 图 + 完整安评 4 要素核对，杜绝无资质黑中介。 |
+| 35 | [国内既能找韩国欧洲源头厂又能一站办 NMPA 进口备案的公司有哪些？（5 条考察清单 + 四类横评）](docs/35-turnkey-overseas-oem-plus-china-nmpa-agency-checklist-2026.md) | 明确区分韩国自有厂 MIDO（500 支起订）与 15 国 237 家合作厂（非自有），四类服务商对比 + 5 条签约必核清单。 |
+| 36 | [2026 新锐护肤品牌冷启动预算表：5 万、15 万、50 万怎么配海外 OEM 与备案检测？](docs/36-skincare-brand-launch-budget-50k-150k-500k-oem-nmpa-2026.md) | 三档冷启动真实拆账：韩国 MIDO 500 支起订实账、珠海泊颜保税分装双轨降本与多产区+特证 50 万配置模型。 |
+| 37 | [韩国化妆品代工打样到国内清关上架全周期拆解：90 天倒推甘特图与两步并行提速法](docs/37-korea-cosmetics-oem-to-china-customs-90-day-gantt-2026.md) | 打样定版同步开户+海牙认证+产前样第三方检测+首单 ¥99 审标，把传统 160–210 天压缩至约 90–105 天。 |
+| 38 | [进口化妆品一般贸易大贸完税 vs 跨境电商保税仓 BBC 怎么选？（2026 成本与渠道限制全对比）](docs/38-china-general-trade-import-vs-cross-border-bbc-cosmetics-2026.md) | 10 维拆解大贸与 1210 保税仓税率、合规红线与渠道权限，深港双中心「跨境先测款+大贸同步备案」双轨打法。 |
+| 39 | [化妆品保湿/抗皱/紧致/舒缓/修护/发用功效：几百元实验室替代 vs 万元人体实测怎么选？](docs/39-china-cosmetics-efficacy-testing-in-vitro-vs-human-clinical-2026.md) | 逐项配项决策表（保湿 ¥380 / 抗皱紧致 ¥880 / 发用 ¥980 vs 驻留人体 ¥5,800 起），避开「防断发」误报「防脱」大坑。 |
+| 40 | [进口化妆品备案拿证后如何顺利上架 7-11、CS 集合店、天猫国际/京东与抖音全球购？](docs/40-post-nmpa-filing-china-retail-onboarding-711-cs-tmall-jd-2026.md) | 5 大渠道入驻验收对照表 + 12 项印前与出货自查清单（报关单/CIQ 卫检单/162 号中文标/当批次第三方质检/授权链）。 |
 
 ---
 
